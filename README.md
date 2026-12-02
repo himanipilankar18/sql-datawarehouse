@@ -1,6 +1,8 @@
-## Link to Notion : https://app.notion.com/p/SQL-Data-Warehouse-Project-27c6f9938637833f952681d828cc2334?source=copy_link
+# Link to Notion : https://app.notion.com/p/SQL-Data-Warehouse-Project-27c6f9938637833f952681d828cc2334?source=copy_link
 
-## 🚀 Project Requirements
+## DataWarehouse
+
+## Project Requirements
 
 ### Building the Data Warehouse (Data Engineering)
 
