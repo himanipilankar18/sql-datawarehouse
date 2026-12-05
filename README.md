@@ -1,6 +1,6 @@
-# Link to Notion : https://app.notion.com/p/SQL-Data-Warehouse-Project-27c6f9938637833f952681d828cc2334?source=copy_link
+Link to Notion : https://app.notion.com/p/SQL-Data-Warehouse-Project-27c6f9938637833f952681d828cc2334?source=copy_link
 
-## DataWarehouse
+## DataWareHouse
 
 ## Project Requirements
 
@@ -27,3 +27,9 @@ Develop SQL-based analytics to deliver detailed insights into:
 - **Sales Trends**
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.  
+
+---
+
+### General Principle 
+Naming Convention : Use Camel Case with lowercase letters and capitalizes the first letter of each word after the first word.
+Avoid reserved words for object names.
