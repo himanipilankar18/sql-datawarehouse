@@ -31,5 +31,5 @@ These insights empower stakeholders with key business metrics, enabling strategi
 ---
 
 ### General Principle 
-Naming Convention : Use Camel Case with lowercase letters and capitalizes the first letter of each word after the first word.
+Naming Convention : Use Snake Case for naming of objects seperated by '_'.
 Avoid reserved words for object names.
